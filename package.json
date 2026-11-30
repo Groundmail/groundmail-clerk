@@ -1,6 +1,6 @@
 {
   "name": "groundmail-clerk",
-  "version": "0.15.28",
+  "version": "0.15.29",
   "description": "Deliver Clerk email.created webhooks through Groundmail",
   "license": "MIT",
   "type": "module",
@@ -43,10 +43,10 @@
     "groundmail": ">=0.13.0"
   },
   "devDependencies": {
-    "groundmail": "0.59.1",
+    "groundmail": "0.60.0",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "scripts": {
     "build": "tsup src/index.ts --format esm --dts --clean",
