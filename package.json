@@ -43,7 +43,7 @@
     "groundmail": ">=0.13.0"
   },
   "devDependencies": {
-    "groundmail": "0.61.0",
+    "groundmail": "0.61.3",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
